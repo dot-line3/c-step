@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%233182f6%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-size=%2220%22 font-family=%22Arial%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22%3EC%3C/text%3E%3C/svg%3E">
+<title>C Step — 한 걸음씩 배우는 C</title>
+<link rel="stylesheet" href="vendor/pretendard/pretendard.css">
+<link rel="stylesheet" href="vendor/codemirror/codemirror.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="brand-mark">C</span> Step</a>
+  <nav class="topnav">
+    <a href="#/" data-nav="home">학습 지도</a>
+    <a href="#/notes" data-nav="notes">오답 노트</a>
+    <a href="#/progress" data-nav="progress">진도 관리</a>
+    <a href="#/about" data-nav="about">출처·안내</a>
+  </nav>
+  <div class="engine-chip" id="engineChip" title="브라우저 안 C 컴파일러 상태"></div>
+</header>
+<main id="app" class="app"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/codemirror/codemirror.js"></script>
+<script src="vendor/codemirror/mode/clike.js"></script>
+<script src="vendor/codemirror/addon/matchbrackets.js"></script>
+<script src="vendor/codemirror/addon/closebrackets.js"></script>
+<script src="vendor/codemirror/addon/active-line.js"></script>
+<script src="js/codec.js"></script>
+<script src="js/c-engine.js"></script>
+<script src="js/runner.js"></script>
+<script src="data/course.js"></script>
+<script src="data/chapters/manifest.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
